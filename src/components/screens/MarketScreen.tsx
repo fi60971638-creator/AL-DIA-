@@ -44,7 +44,11 @@ export const MarketScreen: React.FC<MarketScreenProps> = ({ onNavigate }) => {
     try {
       const saved = localStorage.getItem('aldia_market_cart_v2');
       if (saved) {
-        return JSON.parse(saved);
+        const parsed: CartItem[] = JSON.parse(saved);
+        return parsed.map((item) => {
+          const fresh = INITIAL_34_PRODUCTS.find((p) => p.id === item.product.id);
+          return fresh ? { ...item, product: fresh } : item;
+        });
       }
     } catch (e) {
       console.warn('Error reading cart from localStorage', e);
@@ -558,6 +562,7 @@ export const MarketScreen: React.FC<MarketScreenProps> = ({ onNavigate }) => {
                 src={heroImg}
                 alt="Escritorio organizado con útiles de oficina y escolares de Market ALDIA"
                 className="w-full h-full object-cover"
+                referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-linear-to-t from-[#0B3B60]/70 via-transparent to-transparent flex items-end p-3">
                 <span className="text-[11px] font-bold text-white tracking-wide">
@@ -772,12 +777,13 @@ export const MarketScreen: React.FC<MarketScreenProps> = ({ onNavigate }) => {
                   {/* -------------------------------------------------------- */}
                   {/* 1. IMAGEN DEL PRODUCTO EN LA PARTE SUPERIOR (ESPACIO PPAL) */}
                   {/* -------------------------------------------------------- */}
-                  <div className="relative w-full h-52 sm:h-56 bg-slate-50 overflow-hidden flex items-center justify-center p-3 border-b border-slate-100">
+                  <div className="relative w-full h-52 sm:h-56 bg-white overflow-hidden flex items-center justify-center p-3 border-b border-slate-100">
                     <img
                       src={product.image}
                       alt={product.name}
-                      className="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-300"
+                      className="w-full h-full object-contain rounded-xl group-hover:scale-105 transition-transform duration-300"
                       loading="lazy"
+                      referrerPolicy="no-referrer"
                     />
 
                     {/* Etiqueta de Categoría */}
@@ -988,7 +994,8 @@ export const MarketScreen: React.FC<MarketScreenProps> = ({ onNavigate }) => {
                       <img
                         src={item.product.image}
                         alt={item.product.name}
-                        className="w-16 h-16 rounded-xl object-cover shrink-0 border border-slate-100"
+                        className="w-16 h-16 rounded-xl object-contain bg-white p-1 shrink-0 border border-slate-100"
+                        referrerPolicy="no-referrer"
                       />
 
                       <div className="flex-1 min-w-0">

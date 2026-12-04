@@ -91,7 +91,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 616,
     unit: 'Unidad',
     shortDescription: 'Cuaderno espiral tamaño A4 de 100 hojas con cuadrícula y carátula plastificada resistente.',
-    image: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-01.jpg',
   },
   // 2. Lapiceros
   {
@@ -104,7 +104,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 4151,
     unit: 'Unidad',
     shortDescription: 'Lapicero de tinta seca punta media 1.0mm con trazo continuo y secado rápido.',
-    image: 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-02.jpg',
   },
   // 3. Fólderes
   {
@@ -117,7 +117,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 1042,
     unit: 'Unidad',
     shortDescription: 'Fólder de cartulina manila gruesa tamaño A4 con pestaña reforzada para archivo.',
-    image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-03.jpg',
   },
   // 4. Lápices
   {
@@ -130,7 +130,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 1735,
     unit: 'Unidad',
     shortDescription: 'Lápiz de grafito graduación 2B de madera suave para afilado fácil y trazo nítido.',
-    image: 'https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-04.jpg',
   },
   // 5. Borradores
   {
@@ -143,7 +143,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 834,
     unit: 'Unidad',
     shortDescription: 'Borrador blanco de miga suave libre de látex, no mancha ni desgarra el papel.',
-    image: 'https://images.unsplash.com/photo-1589384267710-7a170981ca78?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-05.jpg',
   },
   // 6. Tajadores
   {
@@ -156,7 +156,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 695,
     unit: 'Unidad',
     shortDescription: 'Tajador ergonómico con depósito recolector de viruta y cuchilla de acero templado.',
-    image: 'https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-06.jpg',
   },
   // 7. Resaltadores
   {
@@ -169,7 +169,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 348,
     unit: 'Unidad',
     shortDescription: 'Resaltador con punta biselada para trazo fino y grueso en colores fluorescentes.',
-    image: 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-07.jpg',
   },
   // 8. Blocks de notas
   {
@@ -182,7 +182,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 209,
     unit: 'Unidad',
     shortDescription: 'Block de notas engomado superior de 80 hojas cuadriculadas para apuntes rápidos.',
-    image: 'https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-08.jpg',
   },
   // 9. Resmas de papel bond A4
   {
@@ -195,7 +195,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 209,
     unit: 'Resma x 500',
     shortDescription: 'Resma de papel bond blanco de 75g tamaño A4 (500 hojas) para impresión y fotocopias.',
-    image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-09.jpg',
   },
   // 10. Resmas de papel bond oficio
   {
@@ -208,7 +208,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 28,
     unit: 'Resma x 500',
     shortDescription: 'Resma de papel bond blanco de 75g tamaño Oficio (500 hojas) de alta blancura.',
-    image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-10.jpg',
   },
   // 11. Archivadores
   {
@@ -221,7 +221,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 209,
     unit: 'Unidad',
     shortDescription: 'Archivador de palanca tamaño A4 con lomo ancho, cantoneras metálicas y portaetiqueta.',
-    image: 'https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-11.jpg',
   },
   // 12. Micas transparentes
   {
@@ -234,7 +234,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 1373,
     unit: 'Unidad',
     shortDescription: 'Funda plástica protectora transparente tamaño A4 con perforación universal estándar.',
-    image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-12.jpg',
   },
   // 13. Sobres manila
   {
@@ -247,7 +247,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 695,
     unit: 'Unidad',
     shortDescription: 'Sobre manila kraft tamaño A4 con cierre engomado para correspondencia y expedientes.',
-    image: 'https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-13.jpg',
   },
   // 14. Plumones
   {
@@ -260,7 +260,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 695,
     unit: 'Unidad',
     shortDescription: 'Plumón escolar de tinta lavable no tóxica con punta cónica para trazos finos y gruesos.',
-    image: 'https://images.unsplash.com/photo-1569683795645-b62e50fbf103?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-14.jpg',
   },
   // 15. Juegos de lápices de colores
   {
@@ -273,7 +273,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 209,
     unit: 'Caja x 12',
     shortDescription: 'Caja con 12 lápices de colores vivos de mina resistente a roturas y suave difuminado.',
-    image: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-15.jpg',
   },
   // 16. Juegos de crayones
   {
@@ -286,7 +286,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 139,
     unit: 'Caja x 12',
     shortDescription: 'Set de crayones de cera extragruesos de colores intensos, ideales para nivel inicial y primaria.',
-    image: 'https://images.unsplash.com/photo-1516962215378-7fa2e137ae93?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-16.jpg',
   },
   // 17. Cartulinas
   {
@@ -299,7 +299,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 695,
     unit: 'Pliego',
     shortDescription: 'Pliego de cartulina escolar de 180g en variedad de colores firmes para manualidades.',
-    image: 'https://images.unsplash.com/photo-1520690214124-2405c5217036?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-17.jpg',
   },
   // 18. Papelotes
   {
@@ -312,7 +312,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 417,
     unit: 'Pliego',
     shortDescription: 'Pliego grande de papelote blanco cuadriculado y rayado para exposiciones y dinámicas.',
-    image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-18.jpg',
   },
   // 19. Paquetes de papel crepé y lustre
   {
@@ -325,7 +325,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 209,
     unit: 'Paquete',
     shortDescription: 'Pack combinado con pliegos de papel crepé corrugado y papel lustre brillante para trabajos escolares.',
-    image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-19.jpg',
   },
   // 20. Pegamentos escolares
   {
@@ -338,7 +338,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 348,
     unit: 'Unidad',
     shortDescription: 'Pegamento en barra lavable de 40g no tóxico con adhesión rápida y sin grumos.',
-    image: 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-20.jpg',
   },
   // 21. Tijeras escolares
   {
@@ -351,7 +351,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 104,
     unit: 'Unidad',
     shortDescription: 'Tijera infantil con punta redondeada de seguridad, hojas de acero inoxidable y mango ergonómico.',
-    image: 'https://images.unsplash.com/photo-1590736704728-f4730bb30770?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-21.jpg',
   },
   // 22. Reglas
   {
@@ -364,7 +364,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 348,
     unit: 'Unidad',
     shortDescription: 'Regla graduada transparente de 30 cm con marcas milimétricas claras y biseladas.',
-    image: 'https://images.unsplash.com/photo-1589384267710-7a170981ca78?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-22.jpg',
   },
   // 23. Cintas adhesivas
   {
@@ -377,7 +377,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 209,
     unit: 'Rollo',
     shortDescription: 'Cinta adhesiva transparente de alta fijación 18mm x 33m para embalaje y forrado de libros.',
-    image: 'https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-23.jpg',
   },
   // 24. Engrapadoras
   {
@@ -390,7 +390,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 49,
     unit: 'Unidad',
     shortDescription: 'Engrapadora metálica de escritorio para grapas 26/6 con capacidad de hasta 25 hojas bond.',
-    image: 'https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-24.jpg',
   },
   // 25. Cajas de grapas
   {
@@ -403,7 +403,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 139,
     unit: 'Caja x 5000',
     shortDescription: 'Caja con 5000 grapas estándar 26/6 galvanizadas de máxima penetración y resistencia.',
-    image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-25.jpg',
   },
   // 26. Paquetes de clips
   {
@@ -416,7 +416,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 139,
     unit: 'Caja x 100',
     shortDescription: 'Caja de 100 clips metálicos niquelados de 33mm con acabado suave que no daña el papel.',
-    image: 'https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-26.jpg',
   },
   // 27. Mochilas escolares
   {
@@ -429,7 +429,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 35,
     unit: 'Unidad',
     shortDescription: 'Mochila escolar ergonómica con espaldar acolchado, compartimento para laptop y bolsillos laterales.',
-    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-27.jpg',
   },
   // 28. Cartucheras
   {
@@ -442,7 +442,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 104,
     unit: 'Unidad',
     shortDescription: 'Cartuchera con triple compartimento y cierre reforzado para útiles de escritura.',
-    image: 'https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-28.jpg',
   },
   // 29. Loncheras escolares
   {
@@ -455,7 +455,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 42,
     unit: 'Unidad',
     shortDescription: 'Lonchera con forro interior térmico impermeable, correa ajustable y fácil limpieza.',
-    image: 'https://images.unsplash.com/photo-1584727638096-042c45049ebe?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-29.jpg',
   },
   // 30. Calculadoras
   {
@@ -468,7 +468,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 35,
     unit: 'Unidad',
     shortDescription: 'Calculadora electrónica de escritorio con pantalla LCD de 12 dígitos y doble alimentación solar y pila.',
-    image: 'https://images.unsplash.com/photo-1587145820266-a5951ee6f620?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-30.jpg',
   },
   // 31. Organizadores de escritorio
   {
@@ -481,7 +481,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 28,
     unit: 'Unidad',
     shortDescription: 'Organizador multifunción de malla metálica con compartimentos para lapiceros, notas y clips.',
-    image: 'https://images.unsplash.com/photo-1507207611509-ec012433ff52?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-31.jpg',
   },
   // 32. Botellas de tinta para impresora
   {
@@ -494,7 +494,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 35,
     unit: 'Botella 70ml',
     shortDescription: 'Botella de tinta original de alto rendimiento para sistema continuo de recarga limpia anti-derrame.',
-    image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-32.jpg',
   },
   // 33. Cartuchos para impresora
   {
@@ -507,7 +507,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 28,
     unit: 'Unidad',
     shortDescription: 'Cartucho de inyección de tinta negro y color con tecnología de secado rápido y texto nítido.',
-    image: 'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-33.jpg',
   },
   // 34. Hojas de stickers y foami
   {
@@ -520,7 +520,7 @@ export const INITIAL_34_PRODUCTS: ProductItem[] = [
     initialStock: 209,
     unit: 'Paquete',
     shortDescription: 'Paquete surtido de láminas de foami (goma eva) en colores vivos y planchas de stickers decorativos.',
-    image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80',
+    image: '/assets/products/prod-34.jpg',
   },
 ];
 
